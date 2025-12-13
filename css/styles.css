@@ -51,18 +51,23 @@ article{
     position: fixed;
     inset: 0;
     width:fit-content;
-    margin:50px auto auto;
+    margin:50px 15% auto;
     
 }
 h1{
     font-size: 950%;
     font-family:'dungeon-font';
-    margin:0px 200px;
+    margin:0px 400px;
     text-align:center;
 
 }
 h2{
     text-align:center;
+}
+h3#character-creator-header3{
+    text-align:center;
+    font-size: 150%;
+    margin-bottom: 20px;
 }
 .contact-form {
     padding: 0% 40%;
@@ -106,4 +111,14 @@ footer{
     margin-left: auto;
     margin-right: auto;
 
+}
+section{
+    margin: 20px 15%;
+}
+#roll-stats{
+    border: none;
+    cursor: pointer;
+}
+#roll-stats:hover{
+    border: 2px solid #E62727;
 }
